@@ -21,6 +21,8 @@ import logging
 import numpy as np
 import time
 
+import utils.transport
+import utils.session
 def main():
     # logging configuration
     logging.basicConfig(level=logging.INFO,
